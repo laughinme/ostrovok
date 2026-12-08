@@ -4,6 +4,10 @@
 
 Команда chupapis, трек «О!дин шаг до идеального отеля», Ostrovok Hackathon 2026.
 
+[Открыть демо](https://okno.prooood.ru/) · [Презентация, PDF](assets/presentation/okno.pdf) · [Видео](https://drive.google.com/file/d/1CpJqB94Zq_3jM0eTI2mJ-tYtdcpiQAoN/view?usp=sharing) · [API](https://okno.prooood.ru/api/docs)
+
+Попробуйте запрос «Тихий отель с видом на море и короткой дорогой до пляжа». Откройте один из результатов и посмотрите, какой номер предлагает сервис и на какие данные опирается.
+
 О!кно собирает знания об отелях Большого Сочи, которых нет в карточках. Видно ли море из окна на этой
 стороне и этаже. Садится ли солнце в море в ноябре. Тихо ли ночью. Сколько идти до пляжа и сколько
 подниматься обратно. Работает ли рядом ночная аптека. Каждый факт хранится вместе с тем, к каким фасадам,
@@ -21,11 +25,7 @@
 - Всё работает без ключа LLM. С ключом система лучше понимает свободный текст, без ключа ту же работу
   делают правила, и в ходе агента видно, что сработало.
 
-Демо-видео: [смотреть на Google Drive](https://drive.google.com/file/d/1CpJqB94Zq_3jM0eTI2mJ-tYtdcpiQAoN/view?usp=sharing).
-
-Презентация: [смотреть на Google Drive](https://drive.google.com/file/d/1t61Ov_OwW4gzXfKq4MS8SH0gsQk3hDd8/view?usp=sharing), PDF также лежит в репозитории: [assets/presentation/okno.pdf](assets/presentation/okno.pdf).
-
-Попробовать без установки: [okno.prooood.ru](https://okno.prooood.ru). Приложение, API и MCP работают на домашнем сервере под Coolify, обновляются автоматически при пуше в `main` (см. [deploy/home](deploy/home)).
+Стенд работает на домашнем сервере в Coolify. [Конфигурация и деплой](deploy/home).
 
 ![Главная: желание своими словами](assets/readme/landing.jpg)
 
